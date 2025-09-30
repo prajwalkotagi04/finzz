@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <div id="header" class="shadow flex justify-between items-center p-4 z-30">
+        <div>
+            <img src="./assets/logo1.png" alt="Logo" class="w-[300px] h-auto">
+        </div>
+        <div>
+            <ul class="relative flex space-x-9 list-none">
+                <li class="hover:text-blue-500 cursor-pointer text-xl"><a href="./index.php">Home</a></li>
+                <li class="hover:text-blue-500 cursor-pointer text-xl"><a href="./about.php">About</a></li>
+                <li class="hover:text-blue-500 cursor-pointer text-xl"><a href="./our_service.php">Services</a></li>
+                <li class="hover:text-blue-500 cursor-pointer text-xl"><a href="./our-projects.php">Project</a></li>
+                <li class="hover:text-blue-500 cursor-pointer text-xl"><a href="./contact-us.php">Contact</a></li>
+            </ul>
+        </div>
+        <div class="flex space-x-4">
+            <img src="./assets/instagram.png" alt="Instagram" class="w-6 h-6">
+            <img src="./assets/facebook.png" alt="Facebook" class="w-6 h-6">
+            <img src="./assets/linkedin.png" alt="LinkedIn" class="w-6 h-6">
+            <img src="./assets/pinterest.png" alt="Pinterest" class="w-6 h-6">
+        </div>
+    </div>
+
+    <script>
+        // Sticky Header
+        const header = document.getElementById("header");
+        const stickyoffset = header.offsetTop;
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > stickyoffset) {
+                header.classList.add('fixed', 'shadow', 'w-[100%]', 'bg-white');
+
+            } else {
+                header.classList.remove('fixed');
+            }
+        })</script>
+</body>
+
+</html>
